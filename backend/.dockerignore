@@ -1,0 +1,12 @@
+node_modules
+npm-debug.log
+.env
+.git
+.gitignore
+serviceAccountKey.json
+pnpm-lock.yaml
+package-lock.json
+Dockerfile
+.dockerignore
+simulate_device.js
+tmp_register_motor.js

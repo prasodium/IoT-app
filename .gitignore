@@ -1,0 +1,20 @@
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+serviceAccountKey.json
+*.keystore
+!frontend/android/app/debug.keystore
+google-services.json
+GoogleService-Info.plist
+
+# Logs
+*.log
